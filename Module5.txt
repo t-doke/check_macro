@@ -1,0 +1,13 @@
+
+Public Sub フォントの色付けクリア()
+
+    '表がなければ終了
+    If Application.WorksheetFunction.CountA(ActiveSheet.Cells) = 0 Then
+        MsgBox "表をペーストしてください"
+        Exit Sub
+    End If
+    
+    '文字の色を抜く
+    ActiveSheet.Cells.Font.ColorIndex = xlAutomatic
+    
+End Sub
