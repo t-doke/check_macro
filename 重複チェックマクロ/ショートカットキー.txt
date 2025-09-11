@@ -1,0 +1,16 @@
+
+Private Sub Workbook_Open()
+
+    Application.OnKey "^j", "初期準備"   ' Ctrl+J
+    
+    Application.OnKey "^/", "同じ値の行を表示"   ' Ctrl+?
+    
+    Application.OnKey "^@", "同じドメインの行を表示して色付け"   ' Ctrl+＠
+    
+    Application.OnKey "^+@", "別のアドレス列でフィルター" ' Ctrl+Shift+＠
+    
+    Application.OnKey "^l", "フィルターオフ"   ' Ctrl+L
+    
+    Application.OnKey "^t", "初期状態に戻す"   ' Ctrl+T
+    
+End Sub
